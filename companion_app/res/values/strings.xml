@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nothing Phone (2a) Biometric Bridge</string>
+    <string name="prompt_title">Hardware Biometric Authorization</string>
+    <string name="prompt_subtitle">Confirm Action on Host Daemon</string>
+    <string name="btn_cancel">Cancel</string>
+</resources>
