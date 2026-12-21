@@ -1,7 +1,15 @@
 *.o
 *.a
 *.so
+*.gcda
+*.gcno
+*.gcov
+*.db*
+*.sqlite*
+*.apk
+*.tmp*
 bin/
 build/
 .env
 *.log
+hosts.yml
